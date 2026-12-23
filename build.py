@@ -14,19 +14,28 @@ FB='https://www.facebook.com/share/1EvoGTtieX/'
 IG='https://www.instagram.com/sawaliniwaraparbhani'
 WA='https://chat.whatsapp.com/JcxEQAyVtbGHnW1wqCK1FN'
 NAV=[('index','Home'),('about','About'),('programs','Programs'),('gallery','Gallery'),('contact','Contact')]
-LOGO='<svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="6" fill="#ffb51f"/><path d="M0 6a6 6 0 0 1 6-6h27L15 42H6a6 6 0 0 1-6-6z" fill="#0f3b34"/><path d="M6 23 21 10l15 13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+LOGO='<img src="assets/logo.jpg" alt="" width="52" height="52">'
+SITE='https://kanerisushmita.github.io/sawali-pratishthan/'
+
+def dim(src):
+    b=(R/src).read_bytes(); i=2
+    while True:  # walk JPEG segments to the frame header
+        m,n=b[i+1],int.from_bytes(b[i+2:i+4],'big')
+        if 0xC0<=m<=0xCF and m not in (0xC4,0xC8,0xCC):
+            return f'width="{int.from_bytes(b[i+7:i+9],"big")}" height="{int.from_bytes(b[i+5:i+7],"big")}"'
+        i+=2+n
 
 def mail(s): return f'mailto:{MAIL}?subject={quote(s)}'
 def ul(items): return '<ul>'+''.join(f'<li>{i}</li>' for i in items)+'</ul>'
 def strip(k):
-    return '<div class="strip">'+''.join(f'<img src="{p["src"]}" alt="{e(p["alt"])}" loading="lazy">' for p in P[k])+'</div>' if P.get(k) else ''
+    return '<div class="strip">'+''.join(f'<img src="{p["src"]}" alt="{e(p["alt"])}" {dim(p["src"])} loading="lazy">' for p in P[k])+'</div>' if P.get(k) else ''
 def more(t,b): return f'<details><summary>{t}</summary>{b}</details>'
 def head(t,d): return f'<header class="page"><div class="wrap"><h1>{t}</h1><p class="lead">{d}</p></div></header>'
 
 def page(name,title,desc,body):
     links=''.join(f'<a href="{n}.html"{" aria-current=page" if n==name else ""}>{l}</a>' for n,l in NAV)
     full='Sawali Pratishthan, Parbhani' if name=='index' else f'{title} | Sawali Pratishthan, Parbhani'
-    og=f'<meta property="og:image" content="{P["hero"]["src"]}">' if P.get('hero') else ''
+    og=f'<meta property="og:image" content="{SITE}{P["hero"]["src"]}">' if P.get('hero') else ''
     (R/f'{name}.html').write_text(f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,7 +45,7 @@ def page(name,title,desc,body):
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{full}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">{og}
 <meta name="theme-color" content="#0f3b34">
-<link rel="icon" href="assets/icon.svg">
+<link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wght@600..700&family=Mukta:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/style.css">
@@ -196,14 +205,16 @@ head('Six programs, one aim: a life with dignity','From a bed near the railway s
 
 # ---------- Gallery ----------
 g=P.get('gallery') or []
-gal=('<div class="gal">'+''.join(f'<button aria-label="Enlarge: {e(p["alt"])}"><img src="{p["src"]}" alt="{e(p["alt"])}" loading="lazy"></button>' for p in g)+'</div><dialog aria-label="Photo viewer"><img alt=""><div class="row"><button class="btn" data-prev>Previous</button><button class="btn" data-next>Next</button><button class="btn" data-close>Close</button></div></dialog>') if g else f'<h2>See our latest photos and videos</h2><p class="lead" style="margin-top:16px">We share daily life at the shelter on social media.</p><div class="row"><a class="btn" href="{FB}">Facebook</a><a class="btn" href="{IG}">Instagram</a></div>'
+gal=('<div class="gal">'+''.join(f'<button aria-label="Enlarge: {e(p["alt"])}"><img src="{p["src"]}" alt="{e(p["alt"])}" {dim(p["src"])} loading="lazy"></button>' for p in g)+'</div><dialog aria-label="Photo viewer"><img alt=""><div class="row"><button class="btn" data-prev>Previous</button><button class="btn" data-next>Next</button><button class="btn" data-close>Close</button></div></dialog>') if g else f'<h2>See our latest photos and videos</h2><p class="lead" style="margin-top:16px">We share daily life at the shelter on social media.</p><div class="row"><a class="btn" href="{FB}">Facebook</a><a class="btn" href="{IG}">Instagram</a></div>'
 page('gallery','Gallery','Photos from Sawali Niwara and the field work of Sawali Pratishthan.',head('Life at Sawali','Moments from the shelter and from our work in the field.')+f'<section><div class="wrap">{gal}</div></section>')
 
 # ---------- Donate ----------
 bank=[('Account name','Sawali Pratishthan',0),('Bank','State Bank of India',0),('Branch','Stadium Branch, Parbhani, Maharashtra',0),('Account number','62051491611',1),('IFSC','SBIN0020016',1),('PAN','AAHTS2807A',1)]
+upi='sawalipratishthan@sbi'
 qr=P.get('qr')
-page('donate','Donate','Donate to Sawali Pratishthan by bank transfer. Bank details for supporting the Sawali Niwara shelter in Parbhani.',head('Keep the roof up','Sawali Niwara runs without government grants. Your gift pays for meals, medicine and a safe bed.')+f'''
-<section><div class="wrap split"><div><h2>Bank transfer</h2><p class="lead">Use these details for a transfer from any bank or app. Please check the account name before you confirm.</p>{f'<img src="{qr["src"]}" alt="{e(qr["alt"])}" style="max-width:260px">' if qr else ""}</div>
+page('donate','Donate','Donate to Sawali Pratishthan by UPI or bank transfer. Bank details for supporting the Sawali Niwara shelter in Parbhani.',head('Keep the roof up','Sawali Niwara runs without government grants. Your gift pays for meals, medicine and a safe bed.')+f'''
+{f'<section class="mist"><div class="wrap split"><div><h2>Scan and pay by UPI</h2><p class="lead">Open any UPI app and scan the code. The name shown should be Sawali Pratishthan, Parbhani.</p></div><div class="upi"><img src="{qr["src"]}" alt="{e(qr["alt"])}" width="280" height="280"><dl class="bank"><div><dt>UPI ID</dt><dd>{upi}</dd><button class="copy" data-v="{upi}" aria-label="Copy UPI ID">Copy</button></div></dl></div></div></section>' if qr else ""}
+<section><div class="wrap split"><div><h2>Bank transfer</h2><p class="lead">Use these details for a transfer from any bank or app. Please check the account name before you confirm.</p></div>
 <dl class="bank">{"".join(f'<div><dt>{a}</dt><dd>{b}</dd>'+(f'<button class="copy" data-v="{b}" aria-label="Copy {a}">Copy</button>' if c else '')+'</div>' for a,b,c in bank)}</dl></div></section>
 <section class="mist"><div class="wrap"><h2>Other ways to give</h2><div class="defs">
 <div><h3>Annadan</h3><p>Sponsor a meal on a birthday, anniversary or memorial day.</p></div>
@@ -225,5 +236,4 @@ page('contact','Contact','Visit Sawali Niwara, volunteer, or partner with Sawali
 <section><div class="wrap"><h2>Where to find us</h2><div class="defs">
 <div><h3>Sawali Niwara (shelter)</h3><address>Survey No. 508, Sakhla Plot,<br>near the railway station,<br>Parbhani 431401, Maharashtra</address><p><a href="{mp('Sakhla Plot, Parbhani 431401, Maharashtra')}">Open the area in Google Maps</a></p></div>
 <div><h3>Office</h3><address>C/o Ajay Madhukarrao Poul,<br>Nrusinh Niwas, behind Trend Mall,<br>Yeldarkar Colony, Basmat Road,<br>Parbhani 431401, Maharashtra</address><p><a href="{mp('Yeldarkar Colony, Basmat Road, Parbhani 431401, Maharashtra')}">Open the area in Google Maps</a></p></div></div></div></section>''')
-(R/'assets/icon.svg').write_text(LOGO.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" '))
 print('built',sorted(p.name for p in R.glob('*.html')))

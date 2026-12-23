@@ -1,0 +1,236 @@
+{
+ "hero": {
+  "src": "assets/img/shelter-front.jpg",
+  "alt": "Staff, residents and guests under a balloon arch outside the Sawali Niwara shelter"
+ },
+ "home": [
+  {
+   "src": "assets/img/serving-meal.jpg",
+   "alt": "A guest hands a plate of food to a resident at the shelter"
+  },
+  {
+   "src": "assets/img/birthday-cake.jpg",
+   "alt": "Residents and visitors gather around a birthday cake"
+  },
+  {
+   "src": "assets/img/food-hospital.jpg",
+   "alt": "Women receive a hot meal from volunteers beside a van"
+  }
+ ],
+ "about": [
+  {
+   "src": "assets/img/team-meeting.jpg",
+   "alt": "A meeting around a long table in the shelter hall"
+  },
+  {
+   "src": "assets/img/student-volunteers.jpg",
+   "alt": "Student volunteers outside the shelter"
+  },
+  {
+   "src": "assets/img/women-visitors.jpg",
+   "alt": "A group of women visiting the shelter"
+  }
+ ],
+ "shelter": [
+  {
+   "src": "assets/img/shelter-gathering.jpg",
+   "alt": "Residents and visitors sit in a circle in the shelter hall, with balloons on the walls"
+  },
+  {
+   "src": "assets/img/shelter-circle.jpg",
+   "alt": "Residents sit in a circle on a red carpet in the shelter hall"
+  },
+  {
+   "src": "assets/img/holi-bonfire.jpg",
+   "alt": "People stand around a bonfire at night"
+  },
+  {
+   "src": "assets/img/exercise.jpg",
+   "alt": "Residents stretch during a group exercise session"
+  }
+ ],
+ "food": [
+  {
+   "src": "assets/img/food-serving.jpg",
+   "alt": "Volunteers serve food to people at an outdoor table"
+  },
+  {
+   "src": "assets/img/food-hospital.jpg",
+   "alt": "Women receive a hot meal from volunteers beside a van"
+  },
+  {
+   "src": "assets/img/food-queue.jpg",
+   "alt": "People gather at an outdoor food distribution"
+  }
+ ],
+ "childcare": [
+  {
+   "src": "assets/img/childcare-meeting.jpg",
+   "alt": "Women attend an information meeting in a hall"
+  },
+  {
+   "src": "assets/img/childcare-survey.jpg",
+   "alt": "Women and team members talk, seated on the floor of a home"
+  }
+ ],
+ "girls": [
+  {
+   "src": "assets/img/girls-hands-raised.jpg",
+   "alt": "Schoolgirls in blue uniforms raise their hands during a workshop"
+  },
+  {
+   "src": "assets/img/girls-circle.jpg",
+   "alt": "A trainer speaks to schoolgirls seated around a classroom"
+  },
+  {
+   "src": "assets/img/girls-classroom.jpg",
+   "alt": "Schoolgirls seated on the floor listen to a workshop"
+  }
+ ],
+ "canal": [
+  {
+   "src": "assets/img/canal-digger.jpg",
+   "alt": "An excavator clears a stream beside green fields"
+  },
+  {
+   "src": "assets/img/canal-excavator.jpg",
+   "alt": "A yellow excavator digs out a dry channel"
+  },
+  {
+   "src": "assets/img/canal-cleared.jpg",
+   "alt": "Water flows along a cleared channel lined with trees"
+  }
+ ],
+ "women": [
+  {
+   "src": "assets/img/women-table.jpg",
+   "alt": "Team members behind a table of packaged food products"
+  },
+  {
+   "src": "assets/img/women-stall.jpg",
+   "alt": "A self-help group stall at an exhibition"
+  },
+  {
+   "src": "assets/img/women-papad.jpg",
+   "alt": "Three women stand behind a large batch of drying papad"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "assets/img/shelter-front.jpg",
+   "alt": "Staff, residents and guests under a balloon arch outside the Sawali Niwara shelter"
+  },
+  {
+   "src": "assets/img/serving-meal.jpg",
+   "alt": "A guest hands a plate of food to a resident at the shelter"
+  },
+  {
+   "src": "assets/img/birthday-cake.jpg",
+   "alt": "Residents and visitors gather around a birthday cake"
+  },
+  {
+   "src": "assets/img/food-hospital.jpg",
+   "alt": "Women receive a hot meal from volunteers beside a van"
+  },
+  {
+   "src": "assets/img/shelter-gathering.jpg",
+   "alt": "Residents and visitors sit in a circle in the shelter hall, with balloons on the walls"
+  },
+  {
+   "src": "assets/img/holi-bonfire.jpg",
+   "alt": "People stand around a bonfire at night"
+  },
+  {
+   "src": "assets/img/shelter-anniversary.jpg",
+   "alt": "A large group in front of the decorated shelter entrance"
+  },
+  {
+   "src": "assets/img/shelter-circle.jpg",
+   "alt": "Residents sit in a circle on a red carpet in the shelter hall"
+  },
+  {
+   "src": "assets/img/food-serving.jpg",
+   "alt": "Volunteers serve food to people at an outdoor table"
+  },
+  {
+   "src": "assets/img/food-queue.jpg",
+   "alt": "People gather at an outdoor food distribution"
+  },
+  {
+   "src": "assets/img/girls-hands-raised.jpg",
+   "alt": "Schoolgirls in blue uniforms raise their hands during a workshop"
+  },
+  {
+   "src": "assets/img/girls-circle.jpg",
+   "alt": "A trainer speaks to schoolgirls seated around a classroom"
+  },
+  {
+   "src": "assets/img/girls-classroom.jpg",
+   "alt": "Schoolgirls seated on the floor listen to a workshop"
+  },
+  {
+   "src": "assets/img/canal-digger.jpg",
+   "alt": "An excavator clears a stream beside green fields"
+  },
+  {
+   "src": "assets/img/canal-excavator.jpg",
+   "alt": "A yellow excavator digs out a dry channel"
+  },
+  {
+   "src": "assets/img/canal-cleared.jpg",
+   "alt": "Water flows along a cleared channel lined with trees"
+  },
+  {
+   "src": "assets/img/women-table.jpg",
+   "alt": "Team members behind a table of packaged food products"
+  },
+  {
+   "src": "assets/img/women-stall.jpg",
+   "alt": "A self-help group stall at an exhibition"
+  },
+  {
+   "src": "assets/img/women-papad.jpg",
+   "alt": "Three women stand behind a large batch of drying papad"
+  },
+  {
+   "src": "assets/img/childcare-meeting.jpg",
+   "alt": "Women attend an information meeting in a hall"
+  },
+  {
+   "src": "assets/img/childcare-survey.jpg",
+   "alt": "Women and team members talk, seated on the floor of a home"
+  },
+  {
+   "src": "assets/img/team-meeting.jpg",
+   "alt": "A meeting around a long table in the shelter hall"
+  },
+  {
+   "src": "assets/img/student-volunteers.jpg",
+   "alt": "Student volunteers outside the shelter"
+  },
+  {
+   "src": "assets/img/women-visitors.jpg",
+   "alt": "A group of women visiting the shelter"
+  },
+  {
+   "src": "assets/img/exercise.jpg",
+   "alt": "Residents stretch during a group exercise session"
+  },
+  {
+   "src": "assets/img/home-food.jpg",
+   "alt": "Home-cooked dishes ready to be served"
+  },
+  {
+   "src": "assets/img/celebration.jpg",
+   "alt": "Residents and visitors gather around a cake"
+  },
+  {
+   "src": "assets/img/hospital-bus.jpg",
+   "alt": "A hospital bus used for a medical visit"
+  }
+ ],
+ "qr": {
+  "src": "assets/img/donate-qr.jpg",
+  "alt": "UPI QR code for Sawali Pratishthan, UPI ID sawalipratishthan@sbi"
+ }
+}
