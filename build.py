@@ -48,7 +48,7 @@ def page(name,title,desc,body):
 <link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wght@600..700&family=Mukta:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -67,7 +67,7 @@ def page(name,title,desc,body):
 </div>
 <p class="legal">Societies Registration Act, 1860: MAH/542/2007. Bombay Public Trusts Act, 1950: F-8342, Parbhani.</p>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>
 ''')
@@ -171,12 +171,14 @@ fac=[('Safe shelter','Cots, bed sheets, blankets, storage boxes and hygiene kits
 ('Family reunion','We trace families, listen to both sides and counsel them through conflict. 22 people have been reunited with their families.'),
 ('Outreach surveys','We look for people in need at railway stations, bus terminals, hospitals and on the streets, and bring them to the shelter.'),
 ('Volunteering','Social work students, activists, institutions, NGOs and companies all take part in the shelter’s work.')]
-def prog(i,t,intro,body): return f'<section class="prog" id="{i}"><div class="wrap"><div class="split"><div><h2>{t}</h2><p class="lead">{intro}</p></div><div>{body}</div></div>{strip(i)}</div></section>'
+GN={g['id']:g for g in P.get('gallery') or []}
+def more_photos(k): return f'<p style="margin-top:20px"><a href="gallery.html#{k}">See all {len(GN[k]["photos"])} photos</a></p>' if k in GN else ''
+def prog(i,t,intro,body): return f'<section class="prog" id="{i}"><div class="wrap"><div class="split"><div><h2>{t}</h2><p class="lead">{intro}</p></div><div>{body}</div></div>{strip(i)}{more_photos(i)}</div></section>'
 shelter=f'''<section class="prog light" id="shelter"><div class="wrap"><div class="split"><div><h2>Sawali Niwara</h2><p class="lead">Our shelter for homeless people, open since October 1, 2024 at Sakhla Plot, near Parbhani railway station.</p>
 <p>Old age, difficult family circumstances, and physical or mental challenges force some people to live on streets, at bus stands and railway stations, or in temples and dargahs. We offer them food and a bed, and also love, company and self-respect.</p><p>The shelter runs without government grants. Generous individuals keep it open.</p></div>
 <ul class="ledger"><li><b>42</b><span>people living at the shelter now</span></li><li><b>138</b><span>people served to date, of whom 22 were reunited with their families and 9 have passed away</span></li><li><b>26</b><span>monthly health camps held</span></li><li><b>20</b><span>eye surgeries performed</span></li><li><b>500+</b><span>generous contributors, with 50 supporting individuals and organizations</span></li></ul></div>
 <div class="fac">{"".join(f'<div><h3>{a}</h3><p>{b}</p></div>' for a,b in fac)}</div>
-<p style="margin-top:40px">Our health partners include the Parbhani Municipal Corporation’s Health Department, R.P. Medical College, Prafulla Patil Ayurvedic Medical College, the Lions Club, and several doctors and donors.</p>{strip("shelter")}</div></section>'''
+<p style="margin-top:40px">Our health partners include the Parbhani Municipal Corporation’s Health Department, R.P. Medical College, Prafulla Patil Ayurvedic Medical College, the Lions Club, and several doctors and donors.</p>{strip("shelter")}{more_photos("life")}</div></section>'''
 food=prog('food','Food distribution','Every Tuesday, about 200 people in need receive a free meal.',
 '<p>We serve relatives of women admitted to hospital, poor families staying with patients, and homeless people, travelers and others going without food around the railway station.</p><p>That is about 800 meals a month, and nearly 10,400 over a year. For relatives of patients in government hospitals, who often struggle to arrange their own meals, it is a real relief.</p><h3>What we want this to do</h3>'+ul(['Make sure no one goes hungry','Ease the burden on relatives accompanying patients','Support homeless and marginalized people','Encourage food donation, generosity and social commitment','Involve individuals, organizations and volunteers in service'])+'<h3>Join in</h3><p>We invite individuals, business owners and organizations to sponsor meals on birthdays, wedding anniversaries, death anniversaries, memorial days and other milestones.</p><p><a class="btn" href="donate.html">Donate food</a></p>')
 child=prog('childcare','Child care scheme support','A survey of single women, and steady work to get their children the support they are entitled to.',
@@ -204,8 +206,9 @@ head('Six programs, one aim: a life with dignity','From a bed near the railway s
 +shelter+food+child+girls+canal+women)
 
 # ---------- Gallery ----------
-g=P.get('gallery') or []
-gal=('<div class="gal">'+''.join(f'<button aria-label="Enlarge: {e(p["alt"])}"><img src="{p["src"]}" alt="{e(p["alt"])}" {dim(p["src"])} loading="lazy"></button>' for p in g)+'</div><dialog aria-label="Photo viewer"><img alt=""><div class="row"><button class="btn" data-prev>Previous</button><button class="btn" data-next>Next</button><button class="btn" data-close>Close</button></div></dialog>') if g else f'<h2>See our latest photos and videos</h2><p class="lead" style="margin-top:16px">We share daily life at the shelter on social media.</p><div class="row"><a class="btn" href="{FB}">Facebook</a><a class="btn" href="{IG}">Instagram</a></div>'
+G=P.get('gallery') or []
+def tile(p): return f'<button aria-label="Enlarge: {e(p["alt"])}"><img src="{p["src"]}" alt="{e(p["alt"])}" {dim(p["src"])} loading="lazy"></button>'
+gal='<ul class="gnav">'+''.join(f'<li><a href="#{g["id"]}">{g["title"]}</a></li>' for g in G)+'</ul>'+''.join(f'<section class="ggroup" id="{g["id"]}"><h2>{g["title"]}</h2><div class="gal{" docs" if g["id"] in ("news","leaflets") else ""}">{"".join(map(tile,g["photos"]))}</div></section>' for g in G)+'<dialog aria-label="Photo viewer"><img alt=""><div class="row"><button class="btn" data-prev>Previous</button><button class="btn" data-next>Next</button><button class="btn" data-close>Close</button></div></dialog>'
 page('gallery','Gallery','Photos from Sawali Niwara and the field work of Sawali Pratishthan.',head('Life at Sawali','Moments from the shelter and from our work in the field.')+f'<section><div class="wrap">{gal}</div></section>')
 
 # ---------- Donate ----------

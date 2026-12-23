@@ -117,116 +117,730 @@
  ],
  "gallery": [
   {
-   "src": "assets/img/shelter-front.jpg",
-   "alt": "Staff, residents and guests under a balloon arch outside the Sawali Niwara shelter"
+   "id": "life",
+   "title": "Life at the shelter",
+   "photos": [
+    {
+     "src": "assets/img/shelter-front.jpg",
+     "alt": "Staff, residents and guests under a balloon arch outside the Sawali Niwara shelter"
+    },
+    {
+     "src": "assets/img/shelter-gathering.jpg",
+     "alt": "Residents and visitors sit in a circle in the shelter hall, with balloons on the walls"
+    },
+    {
+     "src": "assets/img/shelter-circle.jpg",
+     "alt": "Residents sit in a circle on a red carpet in the shelter hall"
+    },
+    {
+     "src": "assets/img/birthday-cake.jpg",
+     "alt": "Residents and visitors gather around a birthday cake"
+    },
+    {
+     "src": "assets/img/celebration.jpg",
+     "alt": "Residents and visitors gather around a cake"
+    },
+    {
+     "src": "assets/img/holi-bonfire.jpg",
+     "alt": "People stand around a bonfire at night"
+    },
+    {
+     "src": "assets/img/shelter-anniversary.jpg",
+     "alt": "A large group in front of the decorated shelter entrance"
+    },
+    {
+     "src": "assets/img/exercise.jpg",
+     "alt": "Residents stretch during a group exercise session"
+    },
+    {
+     "src": "assets/img/women-visitors.jpg",
+     "alt": "A group of women visiting the shelter"
+    },
+    {
+     "src": "assets/img/team-meeting.jpg",
+     "alt": "A meeting around a long table in the shelter hall"
+    },
+    {
+     "src": "assets/photos/83.jpg",
+     "alt": "Residents and visitors sit around the edge of the red-carpeted shelter hall"
+    },
+    {
+     "src": "assets/photos/180.jpg",
+     "alt": "A crowded gathering in the shelter hall"
+    },
+    {
+     "src": "assets/photos/123.jpg",
+     "alt": "A visitor speaks to residents seated in a circle"
+    },
+    {
+     "src": "assets/photos/160.jpg",
+     "alt": "Residents and visitors stand outside the shelter at night"
+    },
+    {
+     "src": "assets/photos/137.jpg",
+     "alt": "Residents stand around a boxed appliance donated to the shelter"
+    },
+    {
+     "src": "assets/photos/30.jpg",
+     "alt": "Visitors hand over a boxed gift at the shelter entrance"
+    },
+    {
+     "src": "assets/photos/16.jpg",
+     "alt": "Visitors deliver a domestic flour mill to the shelter"
+    },
+    {
+     "src": "assets/photos/114.jpg",
+     "alt": "Women in colorful saris greet residents in the corridor"
+    },
+    {
+     "src": "assets/photos/93.jpg",
+     "alt": "People plant a sapling in the shelter grounds"
+    },
+    {
+     "src": "assets/photos/90.jpg",
+     "alt": "A tree planting event beside the shelter building"
+    },
+    {
+     "src": "assets/photos/122.jpg",
+     "alt": "Residents sit together with watermelons and other fruit"
+    },
+    {
+     "src": "assets/photos/98.jpg",
+     "alt": "A visitor offers snacks to seated residents"
+    },
+    {
+     "src": "assets/photos/17.jpg",
+     "alt": "Three people stand in front of the shelter's signboard"
+    },
+    {
+     "src": "assets/photos/59.jpg",
+     "alt": "A meeting in the shelter hall beneath a club banner"
+    },
+    {
+     "src": "assets/photos/71.jpg",
+     "alt": "Residents and visitors stand in a line in the shelter hall"
+    },
+    {
+     "src": "assets/photos/25.jpg",
+     "alt": "Residents listen during a program in the hall"
+    },
+    {
+     "src": "assets/photos/20.jpg",
+     "alt": "A man speaks to residents beside a table of folded clothes"
+    },
+    {
+     "src": "assets/photos/73.jpg",
+     "alt": "Women gather for a program in the shelter hall"
+    },
+    {
+     "src": "assets/photos/177.jpg",
+     "alt": "A selfie with residents and visitors around a decorated table"
+    },
+    {
+     "src": "assets/photos/52.jpg",
+     "alt": "Schoolchildren sit in rows outside a painted school building"
+    },
+    {
+     "src": "assets/photos/39.jpg",
+     "alt": "Residents seated in a circle with a team member standing beside them"
+    },
+    {
+     "src": "assets/photos/111.jpg",
+     "alt": "A visitor hands a gift to a resident in the corridor"
+    },
+    {
+     "src": "assets/photos/70.jpg",
+     "alt": "Visitors stand on the steps of the shelter"
+    },
+    {
+     "src": "assets/photos/178.jpg",
+     "alt": "Three men hold a contribution being handed over"
+    },
+    {
+     "src": "assets/photos/76.jpg",
+     "alt": "A visitor hands a plate to a seated resident and child"
+    },
+    {
+     "src": "assets/photos/138.jpg",
+     "alt": "A resident sits on her bed in her room"
+    },
+    {
+     "src": "assets/photos/82.jpg",
+     "alt": "A resident sits beside her bed, with her belongings around her"
+    },
+    {
+     "src": "assets/photos/9.jpg",
+     "alt": "A resident sits on a bed in a partitioned room"
+    },
+    {
+     "src": "assets/photos/105.jpg",
+     "alt": "Residents and staff talk together in the hall"
+    },
+    {
+     "src": "assets/photos/74.jpg",
+     "alt": "People seated around a table during a session at the shelter"
+    },
+    {
+     "src": "assets/photos/7.jpg",
+     "alt": "A discussion in the shelter hall under two banners"
+    },
+    {
+     "src": "assets/photos/103.jpg",
+     "alt": "Residents watch a program in the packed hall"
+    },
+    {
+     "src": "assets/photos/146.jpg",
+     "alt": "Residents stand beside a garlanded portrait"
+    },
+    {
+     "src": "assets/photos/169.jpg",
+     "alt": "Visitors and residents line both sides of the shelter hall"
+    },
+    {
+     "src": "assets/photos/86.jpg",
+     "alt": "A speaker addresses students in a classroom"
+    },
+    {
+     "src": "assets/photos/149.jpg",
+     "alt": "Residents and visitors in white T-shirts stand in the hall"
+    },
+    {
+     "src": "assets/photos/145.jpg",
+     "alt": "Residents sit before a decorated festival display"
+    },
+    {
+     "src": "assets/photos/153.jpg",
+     "alt": "Families and residents gather in the hall"
+    },
+    {
+     "src": "assets/photos/172.jpg",
+     "alt": "Before and after portraits of a resident, labeled with the shelter's name"
+    },
+    {
+     "src": "assets/photos/10.jpg",
+     "alt": "Two portraits of a resident, side by side"
+    },
+    {
+     "src": "assets/photos/170.jpg",
+     "alt": "A resident shows his inked finger after voting"
+    },
+    {
+     "src": "assets/photos/55.jpg",
+     "alt": "A resident stands outside a polling station"
+    },
+    {
+     "src": "assets/photos/29.jpg",
+     "alt": "A row of people hold up printed leaflets outdoors"
+    },
+    {
+     "src": "assets/photos/150.jpg",
+     "alt": "Team members carry a resident who has died on their shoulders"
+    },
+    {
+     "src": "assets/photos/142.jpg",
+     "alt": "Two people stand beside a funeral pyre"
+    }
+   ]
   },
   {
-   "src": "assets/img/serving-meal.jpg",
-   "alt": "A guest hands a plate of food to a resident at the shelter"
+   "id": "meals",
+   "title": "Meals at the shelter",
+   "photos": [
+    {
+     "src": "assets/img/serving-meal.jpg",
+     "alt": "A guest hands a plate of food to a resident at the shelter"
+    },
+    {
+     "src": "assets/img/home-food.jpg",
+     "alt": "Home-cooked dishes ready to be served"
+    },
+    {
+     "src": "assets/photos/23.jpg",
+     "alt": "Residents eat together, seated in rows on the floor"
+    },
+    {
+     "src": "assets/photos/113.jpg",
+     "alt": "A volunteer serves food to residents seated on the floor"
+    },
+    {
+     "src": "assets/photos/164.jpg",
+     "alt": "Residents share a meal in the shelter hall"
+    },
+    {
+     "src": "assets/photos/3.jpg",
+     "alt": "Flatbreads, a bowl of buttermilk and chutney"
+    },
+    {
+     "src": "assets/photos/46.jpg",
+     "alt": "Residents eat a meal together in the hall"
+    },
+    {
+     "src": "assets/photos/104.jpg",
+     "alt": "Two residents eat at small tables in the corridor"
+    },
+    {
+     "src": "assets/photos/162.jpg",
+     "alt": "Donated groceries and vegetables laid out on the floor"
+    },
+    {
+     "src": "assets/photos/176.jpg",
+     "alt": "Pots of freshly cooked food"
+    },
+    {
+     "src": "assets/photos/141.jpg",
+     "alt": "Residents eat together around the edge of the hall"
+    }
+   ]
   },
   {
-   "src": "assets/img/birthday-cake.jpg",
-   "alt": "Residents and visitors gather around a birthday cake"
+   "id": "health",
+   "title": "Healthcare",
+   "photos": [
+    {
+     "src": "assets/img/hospital-bus.jpg",
+     "alt": "A hospital bus used for a medical visit"
+    },
+    {
+     "src": "assets/photos/126.jpg",
+     "alt": "Health workers in masks talk with a resident"
+    },
+    {
+     "src": "assets/photos/154.jpg",
+     "alt": "People board an ambulance outside the shelter"
+    },
+    {
+     "src": "assets/photos/135.jpg",
+     "alt": "A health worker examines a seated resident's arm"
+    },
+    {
+     "src": "assets/photos/163.jpg",
+     "alt": "A resident with a bandaged eye sits on a hospital bed"
+    },
+    {
+     "src": "assets/photos/156.jpg",
+     "alt": "A resident with a bandaged foot sits on a bed"
+    },
+    {
+     "src": "assets/photos/171.jpg",
+     "alt": "Team members visit a patient on a hospital ward"
+    },
+    {
+     "src": "assets/photos/11.jpg",
+     "alt": "A resident receives medicines at a health camp"
+    },
+    {
+     "src": "assets/photos/81.jpg",
+     "alt": "Residents travel together in a hospital bus"
+    },
+    {
+     "src": "assets/photos/22.jpg",
+     "alt": "Residents follow an exercise instructor"
+    }
+   ]
   },
   {
-   "src": "assets/img/food-hospital.jpg",
-   "alt": "Women receive a hot meal from volunteers beside a van"
+   "id": "families",
+   "title": "Family reunions",
+   "photos": [
+    {
+     "src": "assets/photos/158.jpg",
+     "alt": "Two men stand in front of the shelter's signboard"
+    },
+    {
+     "src": "assets/photos/152.jpg",
+     "alt": "Four people stand together outside the shelter"
+    },
+    {
+     "src": "assets/photos/12.jpg",
+     "alt": "Four people stand together beside the shelter entrance"
+    },
+    {
+     "src": "assets/photos/130.jpg",
+     "alt": "Two women and two men in front of the shelter's signboard"
+    },
+    {
+     "src": "assets/photos/18.jpg",
+     "alt": "People talk outside the shelter door"
+    },
+    {
+     "src": "assets/photos/115.jpg",
+     "alt": "A police officer takes a selfie with colleagues and two women at the shelter"
+    }
+   ]
   },
   {
-   "src": "assets/img/shelter-gathering.jpg",
-   "alt": "Residents and visitors sit in a circle in the shelter hall, with balloons on the walls"
+   "id": "outreach",
+   "title": "Outreach surveys",
+   "photos": [
+    {
+     "src": "assets/photos/174.jpg",
+     "alt": "Team members speak with a person near the railway station"
+    },
+    {
+     "src": "assets/photos/33.jpg",
+     "alt": "A team member sits on the ground talking with a homeless man"
+    },
+    {
+     "src": "assets/photos/43.jpg",
+     "alt": "Volunteers survey people on a railway platform"
+    },
+    {
+     "src": "assets/photos/6.jpg",
+     "alt": "A team member speaks with a woman seated on the ground"
+    },
+    {
+     "src": "assets/photos/65.jpg",
+     "alt": "A volunteer talks with people seated along a roadside"
+    },
+    {
+     "src": "assets/photos/109.jpg",
+     "alt": "Two team members speak with men seated by a wall"
+    },
+    {
+     "src": "assets/photos/27.jpg",
+     "alt": "Three team members talk with a man seated under a tree"
+    },
+    {
+     "src": "assets/photos/37.jpg",
+     "alt": "A team member crouches to speak with a woman at the foot of a stairway"
+    },
+    {
+     "src": "assets/photos/58.jpg",
+     "alt": "A team member takes notes while talking with a woman on the ground"
+    },
+    {
+     "src": "assets/photos/45.jpg",
+     "alt": "A team member stands beside an elderly person at a bus stop"
+    }
+   ]
   },
   {
-   "src": "assets/img/holi-bonfire.jpg",
-   "alt": "People stand around a bonfire at night"
+   "id": "volunteers",
+   "title": "Volunteers and visitors",
+   "photos": [
+    {
+     "src": "assets/img/student-volunteers.jpg",
+     "alt": "Student volunteers outside the shelter"
+    },
+    {
+     "src": "assets/photos/32.jpg",
+     "alt": "A group of men stand outside the shelter"
+    },
+    {
+     "src": "assets/photos/41.jpg",
+     "alt": "Volunteers serve food at a community meal event"
+    },
+    {
+     "src": "assets/photos/167.jpg",
+     "alt": "Visitors give supplies to residents"
+    },
+    {
+     "src": "assets/photos/21.jpg",
+     "alt": "Students and team members stand in a long line outdoors"
+    },
+    {
+     "src": "assets/photos/125.jpg",
+     "alt": "A group poses beneath a banner in the shelter hall"
+    }
+   ]
   },
   {
-   "src": "assets/img/shelter-anniversary.jpg",
-   "alt": "A large group in front of the decorated shelter entrance"
+   "id": "food",
+   "title": "Food distribution",
+   "photos": [
+    {
+     "src": "assets/img/food-hospital.jpg",
+     "alt": "Women receive a hot meal from volunteers beside a van"
+    },
+    {
+     "src": "assets/img/food-serving.jpg",
+     "alt": "Volunteers serve food to people at an outdoor table"
+    },
+    {
+     "src": "assets/img/food-queue.jpg",
+     "alt": "People gather at an outdoor food distribution"
+    },
+    {
+     "src": "assets/photos/134.jpg",
+     "alt": "People eat beside a large pot at night near parked rickshaws"
+    },
+    {
+     "src": "assets/photos/107.jpg",
+     "alt": "A volunteer hands food to a woman at an evening distribution"
+    },
+    {
+     "src": "assets/photos/80.jpg",
+     "alt": "People line up for food at an evening distribution"
+    },
+    {
+     "src": "assets/photos/64.jpg",
+     "alt": "Visitors give clothing to a man outside the shelter"
+    },
+    {
+     "src": "assets/photos/24.jpg",
+     "alt": "Volunteers hand out food packets from a table"
+    },
+    {
+     "src": "assets/photos/49.jpg",
+     "alt": "A volunteer serves two women at night"
+    },
+    {
+     "src": "assets/photos/57.jpg",
+     "alt": "A volunteer hands food packets to a woman and children"
+    },
+    {
+     "src": "assets/photos/175.jpg",
+     "alt": "Volunteers serve hot food from large pots"
+    }
+   ]
   },
   {
-   "src": "assets/img/shelter-circle.jpg",
-   "alt": "Residents sit in a circle on a red carpet in the shelter hall"
+   "id": "childcare",
+   "title": "Child care scheme support",
+   "photos": [
+    {
+     "src": "assets/img/childcare-meeting.jpg",
+     "alt": "Women attend an information meeting in a hall"
+    },
+    {
+     "src": "assets/img/childcare-survey.jpg",
+     "alt": "Women and team members talk, seated on the floor of a home"
+    },
+    {
+     "src": "assets/photos/15.jpg",
+     "alt": "Women review papers together in a home"
+    },
+    {
+     "src": "assets/photos/117.jpg",
+     "alt": "A mother and two children outside their brick home"
+    },
+    {
+     "src": "assets/photos/140.jpg",
+     "alt": "Mothers and children stand together outdoors"
+    },
+    {
+     "src": "assets/photos/106.jpg",
+     "alt": "A mother and two children with a team member at home"
+    },
+    {
+     "src": "assets/photos/148.jpg",
+     "alt": "A child and an adult receive a document"
+    },
+    {
+     "src": "assets/photos/75.jpg",
+     "alt": "A group of women stand together in a lane"
+    },
+    {
+     "src": "assets/photos/4.jpg",
+     "alt": "Two women stand at the doorway of a brick house"
+    },
+    {
+     "src": "assets/photos/133.jpg",
+     "alt": "A team member with two women in a kitchen"
+    },
+    {
+     "src": "assets/photos/120.jpg",
+     "alt": "Children stand together in a doorway"
+    },
+    {
+     "src": "assets/photos/88.jpg",
+     "alt": "A family and team members go through papers on the floor"
+    },
+    {
+     "src": "assets/photos/36.jpg",
+     "alt": "A family stands together with a team member"
+    },
+    {
+     "src": "assets/photos/50.jpg",
+     "alt": "Three women stand close together, smiling"
+    }
+   ]
   },
   {
-   "src": "assets/img/food-serving.jpg",
-   "alt": "Volunteers serve food to people at an outdoor table"
+   "id": "girls",
+   "title": "Guidance for adolescent girls",
+   "photos": [
+    {
+     "src": "assets/img/girls-hands-raised.jpg",
+     "alt": "Schoolgirls in blue uniforms raise their hands during a workshop"
+    },
+    {
+     "src": "assets/img/girls-circle.jpg",
+     "alt": "A trainer speaks to schoolgirls seated around a classroom"
+    },
+    {
+     "src": "assets/img/girls-classroom.jpg",
+     "alt": "Schoolgirls seated on the floor listen to a workshop"
+    },
+    {
+     "src": "assets/photos/60.jpg",
+     "alt": "Trainers stand before a hall of seated schoolgirls"
+    },
+    {
+     "src": "assets/photos/99.jpg",
+     "alt": "Girls play a circle game in a school yard"
+    },
+    {
+     "src": "assets/photos/66.jpg",
+     "alt": "Students raise their hands in a classroom"
+    },
+    {
+     "src": "assets/photos/91.jpg",
+     "alt": "Students stretch their arms up during an activity"
+    },
+    {
+     "src": "assets/photos/118.jpg",
+     "alt": "Schoolgirls pose in rows outside a primary school"
+    },
+    {
+     "src": "assets/photos/94.jpg",
+     "alt": "A trainer and schoolgirls raise their hands together"
+    },
+    {
+     "src": "assets/photos/62.jpg",
+     "alt": "Schoolgirls pose with a trainer outside their school"
+    }
+   ]
   },
   {
-   "src": "assets/img/food-queue.jpg",
-   "alt": "People gather at an outdoor food distribution"
+   "id": "canal",
+   "title": "Canal and stream clearing",
+   "photos": [
+    {
+     "src": "assets/img/canal-digger.jpg",
+     "alt": "An excavator clears a stream beside green fields"
+    },
+    {
+     "src": "assets/img/canal-excavator.jpg",
+     "alt": "A yellow excavator digs out a dry channel"
+    },
+    {
+     "src": "assets/img/canal-cleared.jpg",
+     "alt": "Water flows along a cleared channel lined with trees"
+    },
+    {
+     "src": "assets/photos/139.jpg",
+     "alt": "An excavator arm reaches into a dry channel"
+    },
+    {
+     "src": "assets/photos/8.jpg",
+     "alt": "A stream choked with reeds and weeds"
+    },
+    {
+     "src": "assets/photos/40.jpg",
+     "alt": "A dirt road at dusk with an excavator working beside it"
+    },
+    {
+     "src": "assets/photos/61.jpg",
+     "alt": "An excavator digs dark soil at the edge of a field"
+    },
+    {
+     "src": "assets/photos/89.jpg",
+     "alt": "People stand on a dirt road at sunset near an excavator"
+    },
+    {
+     "src": "assets/photos/2.jpg",
+     "alt": "Thick shrubs fill an overgrown channel"
+    },
+    {
+     "src": "assets/photos/161.jpg",
+     "alt": "Water fills a wide, straight canal"
+    }
+   ]
   },
   {
-   "src": "assets/img/girls-hands-raised.jpg",
-   "alt": "Schoolgirls in blue uniforms raise their hands during a workshop"
+   "id": "women",
+   "title": "Women’s self-help groups",
+   "photos": [
+    {
+     "src": "assets/img/women-table.jpg",
+     "alt": "Team members behind a table of packaged food products"
+    },
+    {
+     "src": "assets/img/women-stall.jpg",
+     "alt": "A self-help group stall at an exhibition"
+    },
+    {
+     "src": "assets/img/women-papad.jpg",
+     "alt": "Three women stand behind a large batch of drying papad"
+    },
+    {
+     "src": "assets/photos/68.jpg",
+     "alt": "Women seated on the floor at a self-help group meeting"
+    },
+    {
+     "src": "assets/photos/84.jpg",
+     "alt": "Women gather around a new green machine decorated for its launch"
+    },
+    {
+     "src": "assets/photos/143.jpg",
+     "alt": "Women and children sit in a circle on a yellow mat"
+    }
+   ]
   },
   {
-   "src": "assets/img/girls-circle.jpg",
-   "alt": "A trainer speaks to schoolgirls seated around a classroom"
+   "id": "news",
+   "title": "In the news",
+   "photos": [
+    {
+     "src": "assets/photos/67.jpg",
+     "alt": "Newspaper report in Marathi on facilities at the shelter"
+    },
+    {
+     "src": "assets/photos/14.jpg",
+     "alt": "Lokprashna report in Marathi on a sari distribution for Makar Sankranti"
+    },
+    {
+     "src": "assets/photos/136.jpg",
+     "alt": "Deshonnati report in Marathi on World Homeless Day in Parbhani"
+    },
+    {
+     "src": "assets/photos/147.jpg",
+     "alt": "Newspaper report in Marathi on World Homeless Day at the shelter"
+    },
+    {
+     "src": "assets/photos/85.jpg",
+     "alt": "Pudhari report in Marathi on a health camp at the shelter"
+    },
+    {
+     "src": "assets/photos/53.jpg",
+     "alt": "Lokmat photo report in Marathi on World Homeless Day"
+    },
+    {
+     "src": "assets/photos/102.jpg",
+     "alt": "Lokmat report in Marathi on homeless residents voting"
+    },
+    {
+     "src": "assets/photos/100.jpg",
+     "alt": "Lokshahi News report in Marathi on a blanket distribution"
+    }
+   ]
   },
   {
-   "src": "assets/img/girls-classroom.jpg",
-   "alt": "Schoolgirls seated on the floor listen to a workshop"
-  },
-  {
-   "src": "assets/img/canal-digger.jpg",
-   "alt": "An excavator clears a stream beside green fields"
-  },
-  {
-   "src": "assets/img/canal-excavator.jpg",
-   "alt": "A yellow excavator digs out a dry channel"
-  },
-  {
-   "src": "assets/img/canal-cleared.jpg",
-   "alt": "Water flows along a cleared channel lined with trees"
-  },
-  {
-   "src": "assets/img/women-table.jpg",
-   "alt": "Team members behind a table of packaged food products"
-  },
-  {
-   "src": "assets/img/women-stall.jpg",
-   "alt": "A self-help group stall at an exhibition"
-  },
-  {
-   "src": "assets/img/women-papad.jpg",
-   "alt": "Three women stand behind a large batch of drying papad"
-  },
-  {
-   "src": "assets/img/childcare-meeting.jpg",
-   "alt": "Women attend an information meeting in a hall"
-  },
-  {
-   "src": "assets/img/childcare-survey.jpg",
-   "alt": "Women and team members talk, seated on the floor of a home"
-  },
-  {
-   "src": "assets/img/team-meeting.jpg",
-   "alt": "A meeting around a long table in the shelter hall"
-  },
-  {
-   "src": "assets/img/student-volunteers.jpg",
-   "alt": "Student volunteers outside the shelter"
-  },
-  {
-   "src": "assets/img/women-visitors.jpg",
-   "alt": "A group of women visiting the shelter"
-  },
-  {
-   "src": "assets/img/exercise.jpg",
-   "alt": "Residents stretch during a group exercise session"
-  },
-  {
-   "src": "assets/img/home-food.jpg",
-   "alt": "Home-cooked dishes ready to be served"
-  },
-  {
-   "src": "assets/img/celebration.jpg",
-   "alt": "Residents and visitors gather around a cake"
-  },
-  {
-   "src": "assets/img/hospital-bus.jpg",
-   "alt": "A hospital bus used for a medical visit"
+   "id": "leaflets",
+   "title": "Leaflets",
+   "photos": [
+    {
+     "src": "assets/photos/127.jpg",
+     "alt": "Shelter leaflet in Marathi, cover page with address and phone numbers"
+    },
+    {
+     "src": "assets/photos/87.jpg",
+     "alt": "Shelter leaflet in Marathi, page on values and services"
+    },
+    {
+     "src": "assets/photos/54.jpg",
+     "alt": "Shelter leaflet in Marathi, page with news clippings and photos"
+    },
+    {
+     "src": "assets/photos/5.jpg",
+     "alt": "Shelter leaflet in Marathi, page with donation details and QR code"
+    },
+    {
+     "src": "assets/photos/77.jpg",
+     "alt": "Poster announcing a donation of 39,501 rupees to the shelter"
+    }
+   ]
   }
  ],
  "qr": {
