@@ -17,3 +17,11 @@ if(dlg){
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
   dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
 }
+
+// Gentle fade-in on scroll. Content stays visible without JavaScript, when printing, or when the visitor prefers reduced motion.
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -5% 0px'});
+  document.querySelectorAll('main h2,main .split>*,main .progs>li,main .strip img,main .gal button').forEach(el=>{
+    if(el.parentElement.closest('.fade')||el.getBoundingClientRect().top<innerHeight)return;
+    el.classList.add('fade');io.observe(el)});
+}
