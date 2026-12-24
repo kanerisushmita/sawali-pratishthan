@@ -226,7 +226,12 @@ page('donate','Donate','Donate to Sawali Pratishthan by UPI or bank transfer. Ba
 {f'<section class="mist"><div class="wrap split"><div><h2>Scan and pay by UPI</h2><p class="lead">Open any UPI app and scan the code. The name shown should be Sawali Pratishthan, Parbhani.</p></div><div class="upi"><img src="{qr["src"]}" alt="{e(qr["alt"])}" width="280" height="280"><dl class="bank"><div><dt>UPI ID</dt><dd>{upi}</dd><button class="copy" data-v="{upi}" aria-label="Copy UPI ID">Copy</button></div></dl></div></div></section>' if qr else ""}
 <section><div class="wrap split"><div><h2>Bank transfer</h2><p class="lead">Use these details for a transfer from any bank or app. Please check the account name before you confirm.</p></div>
 <dl class="bank">{"".join(f'<div><dt>{a}</dt><dd>{b}</dd>'+(f'<button class="copy" data-v="{b}" aria-label="Copy {a}">Copy</button>' if c else '')+'</div>' for a,b,c in bank)}</dl></div></section>
-<section class="mist"><div class="wrap"><h2>Other ways to give</h2><div class="defs">
+<section class="mist" id="receipt"><div class="wrap"><h2>Get your receipt</h2><p class="lead" style="margin-top:18px">After making a transfer, please send us the transaction details by email or WhatsApp, so we can keep a record and issue your receipt.</p>
+<div class="defs"><div><h3>What to send</h3><p>Your full name, the amount, the date and the transaction number. For an 80G receipt, please add your PAN and address.</p></div>
+<div><h3>Tax benefit under 80G</h3><p>Donors can claim an income tax deduction on donations to Sawali Pratishthan under Section 80G, now Section 133 of the Income-tax Act, 2025. How much you can claim depends on the tax regime you choose and the current rules.</p></div></div>
+<div class="row"><a class="btn" href="https://wa.me/919763838718?text={quote('Hello, I have made a donation to Sawali Pratishthan. My transaction details are:')}">WhatsApp 97638 38718</a><a class="btn ghost" style="color:var(--shade)" href="{mail('Donation receipt: transaction details')}">Email the details</a></div>
+<p style="margin-top:18px">Email: <a href="mailto:{MAIL}">{MAIL}</a></p></div></section>
+<section><div class="wrap"><h2>Other ways to give</h2><div class="defs">
 <div><h3>Annadan</h3><p>Sponsor a meal on a birthday, anniversary or memorial day.</p></div>
 <div><h3>Clothing and essentials</h3><p>Clothes, footwear, blankets and hygiene products.</p></div>
 <div><h3>Healthcare</h3><p>Medicines for blood pressure and diabetes, or help with a medical procedure.</p></div>
