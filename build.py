@@ -51,7 +51,7 @@ def page(name,title,desc,body):
 <link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wght@600..700&family=Mukta:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -101,7 +101,8 @@ page('index','Home','Sawali Pratishthan runs a free shelter in Parbhani, Maharas
 <p>Sawali means shade in Marathi. In Parbhani, we give shelter, food, healthcare and company to people who are homeless, destitute, visually impaired or disabled.</p>
 <div class="row"><a class="btn" href="donate.html">Donate</a><a class="btn ghost" href="contact.html#visit">Visit the shelter</a></div></div></div>
 
-<section class="dark" style="border-top:1px solid #ffffff26"><div class="wrap split"><div><h2>What your support has done so far</h2><p>For us, impact is a positive change in one person’s life. These are the people behind the count.</p></div>
+<section class="dark" style="border-top:1px solid #ffffff26"><div class="wrap split"><div><h2>What your support has done so far</h2><p>For us, impact is a positive change in one person’s life. These are the people behind the count.</p>
+<div class="story">{video('welcome-to-shelter','An elderly man is led by the hand to the Sawali Niwara shelter and shown to a bed','')}<div><h3>From the road to a bed of his own</h3><p>Our team walks an elderly man to Sawali Niwara and shows him to his bed.</p><p><a href="programs.html#videos">Watch more videos</a></p></div></div></div>
 <ul class="ledger">
 <li><b>138</b><span>homeless, destitute, visually impaired and disabled people supported</span></li>
 <li><b>22</b><span>people reunited with their families</span></li>
@@ -110,9 +111,6 @@ page('index','Home','Sawali Pratishthan runs a free shelter in Parbhani, Maharas
 <li><b>500</b><span>teenage girls guided on adolescent health and development</span></li>
 <li><b>25</b><span>villages in Purna taluka where we worked on canals, streams and farmer guidance</span></li>
 </ul></div></section>
-
-<section class="mist"><div class="wrap split film"><div><h2>From the road to a bed of his own</h2><p class="lead">Our team walks an elderly man to Sawali Niwara and shows him to his bed.</p><p><a href="programs.html#videos">Watch more videos from the shelter and the streets</a></p></div>
-{video('welcome-to-shelter','An elderly man is led by the hand to the Sawali Niwara shelter and shown to a bed','')}</div></section>
 
 <section><div class="wrap"><h2>Our programs</h2><ul class="progs">{"".join(f'<li><a href="programs.html#{i}"><h3>{t}</h3><span>{d}</span><i aria-hidden="true">→</i></a></li>' for i,t,d in progs)}</ul>{strip("home")}</div></section>
 
