@@ -25,6 +25,9 @@ def dim(src):
             return f'width="{int.from_bytes(b[i+7:i+9],"big")}" height="{int.from_bytes(b[i+5:i+7],"big")}"'
         i+=2+n
 
+def video(n,label,cap):  # assets/video/<n>.mp4 with a poster image <n>.jpg
+    d=dim(f'assets/video/{n}.jpg'); w,h=map(int,re.findall(r'\d+',d))
+    return f'<figure class="vid" style="--r:{w/h:.4f}"><video controls playsinline preload="none" poster="assets/video/{n}.jpg" {d} aria-label="{e(label)}"><source src="assets/video/{n}.mp4" type="video/mp4"><a href="assets/video/{n}.mp4">Download the video</a></video>'+(f'<figcaption>{cap}</figcaption>' if cap else '')+'</figure>'
 def mail(s): return f'mailto:{MAIL}?subject={quote(s)}'
 def ul(items): return '<ul>'+''.join(f'<li>{i}</li>' for i in items)+'</ul>'
 def strip(k):
@@ -48,7 +51,7 @@ def page(name,title,desc,body):
 <link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wght@600..700&family=Mukta:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -107,6 +110,9 @@ page('index','Home','Sawali Pratishthan runs a free shelter in Parbhani, Maharas
 <li><b>500</b><span>teenage girls guided on adolescent health and development</span></li>
 <li><b>25</b><span>villages in Purna taluka where we worked on canals, streams and farmer guidance</span></li>
 </ul></div></section>
+
+<section class="mist"><div class="wrap split film"><div><h2>From the road to a bed of his own</h2><p class="lead">Our team walks an elderly man to Sawali Niwara and shows him to his bed.</p><p><a href="programs.html#videos">Watch more videos from the shelter and the streets</a></p></div>
+{video('welcome-to-shelter','An elderly man is led by the hand to the Sawali Niwara shelter and shown to a bed','')}</div></section>
 
 <section><div class="wrap"><h2>Our programs</h2><ul class="progs">{"".join(f'<li><a href="programs.html#{i}"><h3>{t}</h3><span>{d}</span><i aria-hidden="true">→</i></a></li>' for i,t,d in progs)}</ul>{strip("home")}</div></section>
 
@@ -178,7 +184,10 @@ shelter=f'''<section class="prog light" id="shelter"><div class="wrap"><div clas
 <p>Old age, difficult family circumstances, and physical or mental challenges force some people to live on streets, at bus stands and railway stations, or in temples and dargahs. We offer them food and a bed, and also love, company and self-respect.</p><p>The shelter runs without government grants. Generous individuals keep it open.</p></div>
 <ul class="ledger"><li><b>42</b><span>people living at the shelter now</span></li><li><b>138</b><span>people served to date, of whom 22 were reunited with their families and 9 have passed away</span></li><li><b>26</b><span>monthly health camps held</span></li><li><b>20</b><span>eye surgeries performed</span></li><li><b>500+</b><span>generous contributors, with 50 supporting individuals and organizations</span></li></ul></div>
 <div class="fac">{"".join(f'<div><h3>{a}</h3><p>{b}</p></div>' for a,b in fac)}</div>
-<p style="margin-top:40px">Our health partners include the Parbhani Municipal Corporation’s Health Department, R.P. Medical College, Prafulla Patil Ayurvedic Medical College, the Lions Club, and several doctors and donors.</p>{strip("shelter")}{more_photos("life")}</div></section>'''
+<p style="margin-top:40px">Our health partners include the Parbhani Municipal Corporation’s Health Department, R.P. Medical College, Prafulla Patil Ayurvedic Medical College, the Lions Club, and several doctors and donors.</p>{strip("shelter")}{more_photos("life")}
+<h3 class="vh" id="videos">Videos from our work</h3>
+<div class="vids">{video('meeting-on-bench','A team member talks with an elderly man sitting on a public bench','Talking with an elderly man on a public bench')}{video('homeless-day-songs','Women sing for shelter residents seated around a red carpet','Songs with residents on World Homeless Day')}</div>
+<div class="vids">{video('street-outreach','Volunteers with leaflets speak to people on the streets of Parbhani','Outreach survey on the streets of Parbhani, November 2025')}{video('first-day-care','Staff help a man wash at the shelter','Helping a man wash and start afresh')}{video('help-with-bathing','A team member helps a man who uses crutches to bathe and dress','“God is not in stone, but in people”: help with bathing and dressing')}</div></div></section>'''
 food=prog('food','Food distribution','Every Tuesday, about 200 people in need receive a free meal.',
 '<p>We serve relatives of women admitted to hospital, poor families staying with patients, and homeless people, travelers and others going without food around the railway station.</p><p>That is about 800 meals a month, and nearly 10,400 over a year. For relatives of patients in government hospitals, who often struggle to arrange their own meals, it is a real relief.</p><h3>What we want this to do</h3>'+ul(['Make sure no one goes hungry','Ease the burden on relatives accompanying patients','Support homeless and marginalized people','Encourage food donation, generosity and social commitment','Involve individuals, organizations and volunteers in service'])+'<h3>Join in</h3><p>We invite individuals, business owners and organizations to sponsor meals on birthdays, wedding anniversaries, death anniversaries, memorial days and other milestones.</p><p><a class="btn" href="donate.html">Donate food</a></p>')
 child=prog('childcare','Child care scheme support','A survey of single women, and steady work to get their children the support they are entitled to.',
