@@ -51,7 +51,7 @@ def page(name,title,desc,body):
 <link rel="icon" href="assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wght@600..700&family=Mukta:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -132,6 +132,7 @@ team=[('Yuvraj Marotrao Gavhane','Director','B.A., M.S.W., G.D.C.&A.','20 years 
 ('Adv. Vidya Yashwant Premavati Sarmalkar','Director and Legal Adviser','B.A., M.S.W., LL.B.','20 years in women’s empowerment and legal services.'),
 ('Vitthal Laxmanrao Kale','Director','B.Sc.','More than 20 years in social work and teaching.'),
 ('Kashinathrao Shankarrao Maid','Director','B.A.','Over 25 years in social work. Has personally conducted the funeral rites of more than 200 poor and destitute people.'),
+('Pathan Yakhtyarkhan','Adviser','M.S.W.','30 years of experience as a state-level Master Trainer with YASHADA and UNICEF. City Manager, DAY-NULM, Parbhani City Municipal Corporation.'),
 ('Siddharth Ramrao Tongrao','Master Trainer','M.A., B.Ed. (English)','More than 18 years in social projects such as microplanning and SID, and in teaching.'),
 ('Anurath Marotrao Kamble','Master Trainer','B.Com.','Social work and training programs including SHG, PRA and microplanning since 2007.'),
 ('Anand Dattatray Tupsamander','Master Trainer','B.Com., M.B.A. (Finance), G.D.C.&A.','More than 18 years in training programs including SHG, PRA, microplanning and SID.'),
@@ -185,7 +186,9 @@ shelter=f'''<section class="prog light" id="shelter"><div class="wrap"><div clas
 <p style="margin-top:40px">Our health partners include the Parbhani Municipal Corporation’s Health Department, R.P. Medical College, Prafulla Patil Ayurvedic Medical College, the Lions Club, and several doctors and donors.</p>{strip("shelter")}{more_photos("life")}
 <h3 class="vh" id="videos">Videos from our work</h3>
 <div class="vids">{video('meeting-on-bench','A team member talks with an elderly man sitting on a public bench','Talking with an elderly man on a public bench')}{video('homeless-day-songs','Women sing for shelter residents seated around a red carpet','Songs with residents on World Homeless Day')}</div>
-<div class="vids">{video('street-outreach','Volunteers with leaflets speak to people on the streets of Parbhani','Outreach survey on the streets of Parbhani, November 2025')}{video('first-day-care','Staff help a man wash at the shelter','Helping a man wash and start afresh')}{video('help-with-bathing','A team member helps a man who uses crutches to bathe and dress','“God is not in stone, but in people”: help with bathing and dressing')}</div></div></section>'''
+<div class="vids">{video('street-outreach','Volunteers with leaflets speak to people on the streets of Parbhani','Outreach survey on the streets of Parbhani, November 2025')}{video('first-day-care','Staff help a man wash at the shelter','Helping a man wash and start afresh')}{video('help-with-bathing','A team member helps a man who uses crutches to bathe and dress','“God is not in stone, but in people”: help with bathing and dressing')}</div>
+<h3 class="vh" id="last-rites">Performing the last rites of a homeless and destitute person</h3>
+<div class="vids solo">{video('last-rites','Team members carry a garlanded bier out of the Sawali Niwara shelter to a hearse and on to the cremation ground','')}</div></div></section>'''
 food=prog('food','Food distribution','Every Tuesday, about 200 people in need receive a free meal.',
 '<p>We serve relatives of women admitted to hospital, poor families staying with patients, and homeless people, travelers and others going without food around the railway station.</p><p>That is about 800 meals a month, and nearly 10,400 over a year. For relatives of patients in government hospitals, who often struggle to arrange their own meals, it is a real relief.</p><h3>What we want this to do</h3>'+ul(['Make sure no one goes hungry','Ease the burden on relatives accompanying patients','Support homeless and marginalized people','Encourage food donation, generosity and social commitment','Involve individuals, organizations and volunteers in service'])+'<h3>Join in</h3><p>We invite individuals, business owners and organizations to sponsor meals on birthdays, wedding anniversaries, death anniversaries, memorial days and other milestones.</p><p><a class="btn" href="donate.html">Donate food</a></p>')
 child=prog('childcare','Child care scheme support','A survey of single women, and steady work to get their children the support they are entitled to.',
