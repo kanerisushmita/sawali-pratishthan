@@ -172,6 +172,7 @@ footer a{color:#fff}
 .vid{margin:0;flex:var(--r) 1 0;min-width:0}
 .vid video{display:block;width:100%;height:auto;aspect-ratio:var(--r);background:#0a2a25;border-radius:6px}
 .vid figcaption{margin-top:8px;color:var(--ink-2);line-height:1.4}
+.solo{max-width:760px}
 .story{display:flex;gap:22px;align-items:center;margin-top:32px}
 .story .vid{flex:0 0 min(54%,240px)}
 .story p{margin-top:10px}
